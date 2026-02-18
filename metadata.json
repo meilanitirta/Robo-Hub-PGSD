@@ -1,0 +1,8 @@
+
+{
+  "name": "RoboPGSD Hub",
+  "description": "A comprehensive management and learning platform for the Robotics Club of PGSD, featuring activity tracking, attendance management, and AI-powered learning resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
